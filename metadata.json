@@ -1,0 +1,5 @@
+{
+  "name": "Context Aligner AI",
+  "description": "An intelligent tool that aligns Source Context text files with SRT subtitle files to create a time-coded content timeline using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
